@@ -1,0 +1,29 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+dist/
+downloads/eggs/pip-wheel-metadata/st/write_archive/eggwheelhouse/
+tags
+*.egg-info/
+.installed.cfg
+environment.yml/
+pip-log.txt
+pip-delete-this-directory.txt
+node_modules/
+venv/
+*.DS_Store/
+*.aws/
+*community*
+*.env/
